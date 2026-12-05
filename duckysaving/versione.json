@@ -1,5 +1,5 @@
 {
-  "versione": "0.1.5",
-  "pagina": "https://github.com/BashBBQ/bashbbq.github.io/releases/tag/duckysaving-v0.1.5",
-  "note": "Gruppi di categorie rinominabili ed eliminabili, avviso se il backup fallisce, sul telefono si cambia mese scorrendo, migliorie a Budget, Transazioni e Ricorrenti, più sicurezza."
+  "versione": "0.1.7",
+  "pagina": "https://github.com/BashBBQ/bashbbq.github.io/releases/tag/duckysaving-v0.1.7",
+  "note": "Transazioni divise tra più categorie, filtro «Senza categoria», protezione dei budget con password, tastierino importi con operatori."
 }
