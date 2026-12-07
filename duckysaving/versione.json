@@ -1,5 +1,5 @@
 {
-  "versione": "0.1.7",
-  "pagina": "https://github.com/BashBBQ/bashbbq.github.io/releases/tag/duckysaving-v0.1.7",
-  "note": "Transazioni divise tra più categorie, filtro «Senza categoria», protezione dei budget con password, tastierino importi con operatori."
+  "versione": "0.1.8",
+  "pagina": "https://github.com/BashBBQ/bashbbq.github.io/releases/tag/duckysaving-v0.1.8",
+  "note": "Confronto del saldo con la banca e avviso dei consensi in scadenza (desktop), correzioni minori."
 }
