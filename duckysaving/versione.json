@@ -1,5 +1,5 @@
 {
-  "versione": "0.1.16",
-  "pagina": "https://github.com/BashBBQ/bashbbq.github.io/releases/tag/duckysaving-v0.1.16",
-  "note": "Etichetta «Disponibile in categoria (mese)» nel modulo transazione; movimenti «In sospeso in banca» in Banche"
+  "versione": "0.1.17",
+  "pagina": "https://github.com/BashBBQ/bashbbq.github.io/releases/tag/duckysaving-v0.1.17",
+  "note": "Percentuali di gruppi e categorie nei Report; nuova versione controllata a ogni avvio e al ritorno nell'app"
 }
