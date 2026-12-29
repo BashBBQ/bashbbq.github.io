@@ -1,5 +1,5 @@
 {
-  "versione": "0.1.34",
-  "pagina": "https://github.com/BashBBQ/bashbbq.github.io/releases/tag/duckysaving-v0.1.34",
-  "note": "Saldo banca sincronizzato, elenco transazioni per categoria nel Report, correzioni dell'audit"
+  "versione": "0.1.35",
+  "pagina": "https://github.com/BashBBQ/bashbbq.github.io/releases/tag/duckysaving-v0.1.35",
+  "note": "Conti di accantonamento sincronizzati tra i dispositivi (saldo banca Hype uguale su Android)."
 }
